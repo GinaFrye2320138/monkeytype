@@ -1,6 +1,7 @@
 {
   "name": "english_450k",
   "leftToRight": true,
+  "noLazyMode": true,
   "words": [
     "a",
     "AA",
