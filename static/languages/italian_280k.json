@@ -1,6 +1,7 @@
 {
   "name": "italian_280k",
   "leftToRight": true,
+  "bcp47": "it-IT",
   "words": [
     "abaca",
     "abache",
