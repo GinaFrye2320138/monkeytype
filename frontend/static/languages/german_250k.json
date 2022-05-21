@@ -58725,8 +58725,6 @@
     "Fallzahl",
     "Fallzahlen",
     "Falott",
-    "FALSCH",
-    "FALSCH",
     "Falschaussage",
     "fälschbar",
     "Falschbeurkundung",
@@ -223719,8 +223717,6 @@
     "Wahnvorstellungen",
     "Wahnwitz",
     "wahnwitzig",
-    "WAHR",
-    "WAHR",
     "wahre",
     "Wahre",
     "wahren",
@@ -239649,6 +239645,8 @@
     "Zysten",
     "Zystoskop",
     "Zystoskopie",
-    "Zytologie"
+    "Zytologie",
+    "FALSCH",
+    "WAHR"
   ]
 }
