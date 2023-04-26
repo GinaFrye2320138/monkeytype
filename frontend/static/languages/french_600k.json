@@ -1,6 +1,5 @@
 {
   "name": "french_600k",
-  "leftToRight": true,
   "_comment": "Sourced from https://infolingu.univ-mlv.fr/DonneesLinguistiques/Dictionnaires/telechargement.html the 10/26/2022",
   "bcp47": "fr-FR",
   "words": [
