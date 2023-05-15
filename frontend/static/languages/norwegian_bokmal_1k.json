@@ -1,6 +1,7 @@
 {
-  "name": "norwegian_1k",
-  "bcp47": "no-NO",
+  "name": "norwegian_bokmal_1k",
+  "orderedByFrequency": true,
+  "bcp47": "nb-NO",
   "words": [
     "i",
     "og",
