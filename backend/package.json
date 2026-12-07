@@ -88,7 +88,7 @@
     "concurrently": "8.2.2",
     "eslint": "8.57.1",
     "eslint-watch": "8.0.0",
-    "openapi3-ts": "2.0.2",
+    "openapi3-ts": "4.6.2",
     "oxlint": "1.15.0",
     "readline-sync": "1.4.10",
     "supertest": "6.2.3",
